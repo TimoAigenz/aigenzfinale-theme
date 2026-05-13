@@ -1,0 +1,6 @@
+<div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;background:#020408;font-family:'Cormorant Garamond',serif;">
+<p style="font-size:9px;letter-spacing:.38em;text-transform:uppercase;color:rgba(240,255,224,0.4);margin-bottom:16px;">404</p>
+<h1 style="font-weight:300;font-size:64px;color:#f0ffe0;margin-bottom:20px;">Seite nicht gefunden.</h1>
+<p style="font-size:14px;color:rgba(240,255,224,0.4);margin-bottom:40px;">Diese Seite existiert nicht — aber dein Glow schon.</p>
+<a href="/" style="background:#f0ffe0;color:#020408;padding:14px 32px;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;">Zurück zur Startseite →</a>
+</div>

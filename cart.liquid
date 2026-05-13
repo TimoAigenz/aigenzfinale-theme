@@ -1,0 +1,653 @@
+{% comment %}AURAQ LABS — Chrome Skin Collection 2026{% endcomment %}
+{{ 'theme.css' | asset_url | stylesheet_tag }}
+
+<div id="prog"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nl">AURAQ LABS</a>
+  <ul class="nm">
+    <li><a href="#products">Produkte</a></li>
+    <li><a href="#ergebnisse">Ergebnisse</a></li>
+    <li><a href="#routine">Routine</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <a href="https://auraqlabs.myshopify.com/collections/all" class="nc">Shop — ab €24</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hl">
+    <img src="{{ 'model-hero-male.jpg' | asset_url }}" alt="AURAQ LABS" loading="eager"/>
+    <div style="position:absolute;bottom:18px;left:18px;z-index:2;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(240,255,224,.35);">Glass Skin Effect</div>
+  </div>
+  <div class="hr">
+    <div class="ht">
+      <p style="font-size:9px;letter-spacing:.38em;text-transform:uppercase;color:#5eead4;margin-bottom:14px;">Glow-Maxxing Protocol — 2026</p>
+      <h1 class="htitle">Glow That<br><em style="font-style:italic;">Changes</em><br><strong style="font-weight:600;">The Room.</strong></h1>
+      <p style="font-size:13px;line-height:1.65;color:rgba(240,255,224,.4);margin-bottom:28px;max-width:310px;">Engineered für deinen überzeugendsten Glow. Besser als Peptide. Besser als alles davor.</p>
+      <div style="display:flex;flex-direction:column;gap:11px;">
+        <a href="https://auraqlabs.myshopify.com/collections/all" class="btn">System entdecken →</a>
+        <a href="#routine" class="btng">Routine ansehen</a>
+      </div>
+    </div>
+    <!-- Interactive Group Shot -->
+    <div class="hp" onclick="clearHS()">
+      <img src="{{ 'group-shot-maxx.jpg' | asset_url }}" alt="Chrome Skin Collection" loading="eager"/>
+      <div style="position:absolute;left:22%;top:62%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('dawn')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#c084fc;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #c084fc90;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #c084fc;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-dawn" style="position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:190px;background:rgba(4,6,18,.97);border:1px solid #c084fc35;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#c084fc,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#c084fc;margin-bottom:4px;">Ritual Foam</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">DAWN</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Cleanse like a ritual.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€24</span>
+      <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#c084fc;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('solar')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#fbbf24;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #fbbf2490;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #fbbf24;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-solar" style="position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:190px;background:rgba(4,6,18,.97);border:1px solid #fbbf2435;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#fbbf24,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#fbbf24;margin-bottom:4px;">Radiance Serum</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">SOLAR</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Vitamin C. Ab Tag 1.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€28</span>
+      <a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#fbbf24;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:76%;top:65%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('aura')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#93c5fd;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #93c5fd90;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #93c5fd;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-aura" style="position:absolute;bottom:calc(100% + 14px);right:-8px;width:190px;background:rgba(4,6,18,.97);border:1px solid #93c5fd35;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#93c5fd,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#93c5fd;margin-bottom:4px;">Glow Oil</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">AURA</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">3 Tropfen. Der Raum.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€32</span>
+      <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#93c5fd;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:rgba(240,255,224,.25);white-space:nowrap;pointer-events:none;z-index:5;">✦ Auf Produkt tippen</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mqt"><span class="mqi">Glow-Maxxing Protocol <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Besser als Peptide <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Glass Skin Protocol <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">AURAQ LABS <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Dark Chrome Aesthetic <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Skin that speaks first <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Chrome Skin Collection <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Glow-Maxxing Protocol <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Besser als Peptide <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Glass Skin Protocol <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">AURAQ LABS <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Dark Chrome Aesthetic <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Skin that speaks first <span style="color:rgba(94,234,212,.3);">·</span></span><span class="mqi">Chrome Skin Collection <span style="color:rgba(94,234,212,.3);">·</span></span></div>
+</div>
+
+<!-- GLOW STRIP -->
+<div class="gs">
+  <div class="gi" onmouseover="this.querySelector('.gl').style.opacity=1" onmouseout="this.querySelector('.gl').style.opacity=0"><div class="gl" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#93c5fd,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:26px;color:#93c5fd;margin-bottom:12px;">◈</div><p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#93c5fd;margin-bottom:6px;">Sofort sichtbar</p><h3 style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#93c5fd;margin-bottom:5px;">Glass Skin</h3><p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.55;">Sichtbar glattere Haut mit natürlichem Glow-Effekt ab der ersten Anwendung.</p></div><div class="gi" onmouseover="this.querySelector('.gl').style.opacity=1" onmouseout="this.querySelector('.gl').style.opacity=0"><div class="gl" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#5eead4,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:26px;color:#5eead4;margin-bottom:12px;">✦</div><p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#5eead4;margin-bottom:6px;">100% Vegan</p><h3 style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#5eead4;margin-bottom:5px;">Clean Formula</h3><p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.55;">Keine Parabene, kein Mineral Öl, keine Silikone. Nur was deine Haut wirklich braucht.</p></div><div class="gi" onmouseover="this.querySelector('.gl').style.opacity=1" onmouseout="this.querySelector('.gl').style.opacity=0"><div class="gl" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#c084fc,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:26px;color:#c084fc;margin-bottom:12px;">◎</div><p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#c084fc;margin-bottom:6px;">EU Produziert</p><h3 style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#c084fc;margin-bottom:5px;">Made in EU</h3><p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.55;">Entwickelt unter höchsten EU-Qualitätsstandards. Keine Kompromisse.</p></div><div class="gi" onmouseover="this.querySelector('.gl').style.opacity=1" onmouseout="this.querySelector('.gl').style.opacity=0"><div class="gl" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#fbbf24,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:26px;color:#fbbf24;margin-bottom:12px;">◆</div><p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#fbbf24;margin-bottom:6px;">Klinisch geprüft</p><h3 style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#fbbf24;margin-bottom:5px;">Derma Tested</h3><p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.55;">Dermatologisch getestet für alle Hauttypen. Auch für empfindliche Haut.</p></div>
+</div>
+
+<!-- SOCIAL PROOF -->
+<div class="sp">
+  <div class="si"><div class="sn" style="color:#93c5fd;" id="c1">0+</div><div class="sl">Zufriedene Kunden</div></div>
+  <div class="si"><div class="sn" style="color:#fbbf24;">4.9 ★</div><div class="sl">Bewertung</div></div>
+  <div class="si"><div class="sn" style="color:#5eead4;" id="c2">0%</div><div class="sl">Ergebnisse in 14 Tagen</div></div>
+  <div class="si" style="border-right:none;"><div class="sn" style="color:#c084fc;">5</div><div class="sl">Produkte. 1 System.</div></div>
+</div>
+
+<!-- MOODGRID -->
+<section id="story">
+  <div class="mg">
+    <div class="mc"><img src="{{ 'model-female.jpg' | asset_url }}" alt="Glass Skin Model" loading="lazy"/><div style="position:absolute;bottom:16px;left:18px;z-index:2;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(240,255,224,.35);">Model — Glass Skin Effect</div></div>
+    <div class="mt">
+      <div style="display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(94,234,212,.2);padding:6px 14px;margin-bottom:20px;width:fit-content;"><div style="width:5px;height:5px;border-radius:50%;background:#5eead4;"></div><span style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#5eead4;">Unsere Mission</span></div>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(28px,3.5vw,48px);line-height:1.05;margin-bottom:16px;">Incredible skin,<br><em style="font-style:italic;color:#93c5fd;">every day.</em></h2>
+      <p style="font-size:13px;line-height:1.7;color:rgba(240,255,224,.4);margin-bottom:24px;max-width:370px;">Wir glauben, dass guter Glow kein Zufall ist. AURAQ LABS wurde in Deutschland entwickelt — für Menschen die Ergebnisse sehen wollen, nicht nur Versprechen hören.</p>
+      <a href="https://auraqlabs.myshopify.com/collections/all" class="btng">Jetzt entdecken →</a>
+    </div>
+    <div class="mc" onclick="clearHS()">
+      <img src="{{ 'group-shot-all5.jpg' | asset_url }}" alt="Chrome Skin Collection" loading="lazy"/>
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 70%,rgba(2,4,8,.6) 100%);pointer-events:none;z-index:1;"></div>
+      <div style="position:absolute;bottom:16px;left:18px;z-index:2;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(240,255,224,.35);">Chrome Skin Collection</div>
+    </div>
+    <div class="mc"><img src="{{ 'model-moodgrid-male.jpg' | asset_url }}" alt="Daily Glow" loading="lazy"/><div style="position:absolute;bottom:16px;left:18px;z-index:2;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(240,255,224,.35);">Model — Daily Glow</div></div>
+  </div>
+</section>
+
+<!-- LOOKSMAXX -->
+<section style="padding:100px 56px;background:linear-gradient(135deg,rgba(8,20,50,.8),rgba(2,4,8,1));border-top:1px solid rgba(240,255,224,.06);text-align:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(10,30,70,.5),transparent 70%);pointer-events:none;"></div>
+  <div style="position:relative;z-index:2;max-width:780px;margin:0 auto;">
+    <p style="font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:#5eead4;margin-bottom:14px;">Glow-Maxxing Protocol</p>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(50px,8vw,96px);line-height:.95;margin-bottom:22px;">Besser als<br><em style="font-style:italic;background:linear-gradient(135deg,#93c5fd,#a78bfa,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Peptide.</em></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:32px;"><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Glass Skin</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Looksmaxxing</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Glow-Maxxing</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Kein Mineral Öl</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Vegan & Clean</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">EU Produziert</span><span style="border:1px solid rgba(147,197,253,.25);padding:8px 16px;font-size:10px;letter-spacing:.15em;color:#93c5fd;">Dermatologisch getestet</span></div>
+    <p style="font-size:14px;line-height:1.7;color:rgba(240,255,224,.4);max-width:500px;margin:0 auto 32px;">5 präzise formulierte Produkte die zusammenwirken — um deiner Haut zu geben was Peptide nur versprechen.</p>
+    <a href="https://auraqlabs.myshopify.com/collections/all" class="btn">System entdecken →</a>
+  </div>
+</section>
+
+<!-- ROUTINE -->
+<section id="routine" style="padding:100px 56px;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:48px;">
+    <p class="stag">Das System</p>
+    <h2 class="stit">Deine Routine.<br><em style="color:#a78bfa;">Dein Tempo.</em></h2>
+    <p style="font-size:13px;color:rgba(240,255,224,.4);max-width:420px;margin:14px auto 0;line-height:1.65;">Starte mit einem Produkt — oder bau dir die komplette Routine. Jedes Produkt steht für sich.</p>
+  </div>
+  <div style="display:flex;justify-content:center;border-bottom:1px solid rgba(240,255,224,.06);margin-bottom:40px;">
+    <button onclick="stab('m')" id="tb-m" style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:13px 32px;background:none;border:none;color:#f0ffe0;cursor:pointer;border-bottom:1px solid #f0ffe0;position:relative;bottom:-1px;">☀ Morgen</button>
+    <button onclick="stab('e')" id="tb-e" style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:13px 32px;background:none;border:none;color:rgba(240,255,224,.35);cursor:pointer;">◑ Abend</button>
+    <button onclick="stab('n')" id="tb-n" style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:13px 32px;background:none;border:none;color:rgba(240,255,224,.35);cursor:pointer;">⚡ Minimal</button>
+  </div>
+  <div id="rt-m" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:980px;margin:0 auto;">
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#c084fc30'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#c084fc;margin-bottom:4px;">Schritt 1 — Pflicht</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-dawn.jpg' | asset_url }}" alt="DAWN" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#c084fc;margin-bottom:2px;">DAWN</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#c084fc;margin-bottom:8px;">Ritual Foam</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">1–2 Pumpen einmassieren, abspülen. Die Basis für alles andere.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€24</span>
+    <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#c084fc;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#fbbf2430'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#fbbf24;margin-bottom:4px;">Schritt 2 — Empfohlen</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-solar.jpg' | asset_url }}" alt="SOLAR" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#fbbf24;margin-bottom:2px;">SOLAR</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#fbbf24;margin-bottom:8px;">Radiance Serum</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Erbsengroße Menge einmassieren. Vitamin C für sichtbaren Glow ab Tag 1.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€28</span>
+    <a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#fbbf24;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid #93c5fd20;padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#93c5fd30'" onmouseout="this.style.borderColor='#93c5fd20'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.25);margin-bottom:4px;">Optional — Schritt 3</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-aura.jpg' | asset_url }}" alt="AURA" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#93c5fd;margin-bottom:2px;">AURA</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#93c5fd;margin-bottom:8px;">Glow Oil</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">3–4 Tropfen auf Wangenknochen eintippen. Der ultimative Glow-Finisher.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€32</span>
+    <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#93c5fd;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+  </div>
+  <div id="rt-e" style="display:none;grid-template-columns:repeat(3,1fr);gap:2px;max-width:980px;margin:0 auto;">
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#c084fc30'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#c084fc;margin-bottom:4px;">Schritt 1 — Pflicht</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-dawn.jpg' | asset_url }}" alt="DAWN" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#c084fc;margin-bottom:2px;">DAWN</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#c084fc;margin-bottom:8px;">Ritual Foam</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Abends gründlich reinigen — bereitet die Haut optimal für die Nacht vor.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€24</span>
+    <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#c084fc;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#5eead430'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#5eead4;margin-bottom:4px;">Schritt 2 — Empfohlen</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-lunar.jpg' | asset_url }}" alt="LUNAR" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#5eead4;margin-bottom:2px;">LUNAR</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#5eead4;margin-bottom:8px;">Hydra Gel</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Leichtes Gel für tiefe Hydration über Nacht. Glass-Skin am Morgen.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€26</span>
+    <a href="https://auraqlabs.myshopify.com/products/lunar-hydra-gel" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#5eead4;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid #a78bfa20;padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#a78bfa30'" onmouseout="this.style.borderColor='#a78bfa20'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.25);margin-bottom:4px;">Optional — Schritt 3</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-eclipse.jpg' | asset_url }}" alt="ECLIPSE" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#a78bfa;margin-bottom:2px;">ECLIPSE</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#a78bfa;margin-bottom:8px;">Daily Cream</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Verfeinert Poren, klärt das Hautbild. Morgens & abends verwendbar.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€29</span>
+    <a href="https://auraqlabs.myshopify.com/products/eclipse-daily-cream" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#a78bfa;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+  </div>
+  <div id="rt-n" style="display:none;grid-template-columns:repeat(3,1fr);gap:2px;max-width:980px;margin:0 auto;">
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#c084fc30'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#c084fc;margin-bottom:4px;">Jeden Tag</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-dawn.jpg' | asset_url }}" alt="DAWN" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#c084fc;margin-bottom:2px;">DAWN</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#c084fc;margin-bottom:8px;">Ritual Foam</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Der Pflicht-Schritt. Reinigt tief und bereitet die Haut für alles vor.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€24</span>
+    <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#c084fc;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#93c5fd30'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#93c5fd;margin-bottom:4px;">Bestseller ★</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-aura.jpg' | asset_url }}" alt="AURA" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#93c5fd;margin-bottom:2px;">AURA</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#93c5fd;margin-bottom:8px;">Glow Oil</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">3 Tropfen. Der einfachste Glow-Upgrade den du machen kannst.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€32</span>
+    <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#93c5fd;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.06);padding:26px 22px;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='#fbbf2430'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <p style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#fbbf24;margin-bottom:4px;">Vitamin C Boost</p>
+  <div style="height:150px;margin:10px 0 14px;overflow:hidden;border:1px solid rgba(240,255,224,.06);position:relative;">
+    <img src="{{ 'product-solar.jpg' | asset_url }}" alt="SOLAR" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,#060a1a 100%);"></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:#fbbf24;margin-bottom:2px;">SOLAR</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:#fbbf24;margin-bottom:8px;">Radiance Serum</p>
+  <p style="font-size:11px;color:rgba(240,255,224,.35);line-height:1.6;margin-bottom:14px;">Für sichtbaren Glow und Aufhellung. Das Serum das alles verändert.</p>
+  <div style="display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;">€28</span>
+    <a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum" style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;text-decoration:none;background:#fbbf24;color:#020408;font-weight:600;">→</a>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" style="padding:100px 0 60px;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;padding:0 56px;margin-bottom:44px;">
+    <div><p class="stag">Die Kollektion</p><h2 class="stit">Chrome Skin<br><em style="color:#93c5fd;">Collection.</em></h2></div>
+    <p style="font-size:12px;color:rgba(240,255,224,.35);max-width:220px;text-align:right;line-height:1.6;">Jedes Produkt für einen spezifischen Moment in deiner Routine.</p>
+  </div>
+  <div class="ps"><div style="flex-shrink:0;width:310px;background:#060a1a;border:1px solid rgba(240,255,224,.06);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="height:270px;overflow:hidden;position:relative;">
+    <img src="{{ 'product-dawn.jpg' | asset_url }}" alt="DAWN" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='none'"/><div style="position:absolute;top:12px;left:12px;font-size:8px;letter-spacing:.2em;text-transform:uppercase;padding:5px 11px;border:1px solid #c084fc50;color:#c084fc;background:#c084fc10;z-index:2;">Die Basis</div>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,#060a1a 100%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:#c084fc;transform:scaleX(0);transform-origin:left;transition:transform .5s;"></div>
+  </div>
+  <div style="padding:20px 22px 26px;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:#f0ffe0;line-height:1;margin-bottom:2px;">DAWN</h3>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:#c084fc;margin-bottom:10px;">Ritual Foam</p>
+    <p style="font-size:11px;color:rgba(240,255,224,.32);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Cleanse like a ritual. Glow like a weapon. Sulfatfrei — sanft genug für jeden Tag, stark genug um den Unterschied zu machen.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">€24</span>
+      <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:9px 18px;text-decoration:none;background:transparent;border:1px solid #c084fc40;color:rgba(240,255,224,.5);">Kaufen →</a>
+    </div>
+  </div>
+</div>
+<div style="flex-shrink:0;width:380px;background:#060a1a;border:1px solid rgba(240,255,224,.1);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.1)'">
+  <div style="height:320px;overflow:hidden;position:relative;">
+    <img src="{{ 'product-solar.jpg' | asset_url }}" alt="SOLAR" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='none'"/><div style="position:absolute;top:12px;left:12px;font-size:8px;letter-spacing:.2em;text-transform:uppercase;padding:5px 11px;border:1px solid #fbbf2450;color:#fbbf24;background:#fbbf2410;z-index:2;">Bestseller ★</div>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,#060a1a 100%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:#fbbf24;transform:scaleX(0);transform-origin:left;transition:transform .5s;"></div>
+  </div>
+  <div style="padding:20px 22px 26px;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:600;color:#fbbf24;line-height:1;margin-bottom:2px;">SOLAR</h3>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:#fbbf24;margin-bottom:10px;">Radiance Serum</p>
+    <p style="font-size:11px;color:rgba(240,255,224,.32);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Vitamin C auf einem anderen Level. Glow der aussieht als hättest du zwei Wochen Urlaub gemacht — ab Tag 1.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">€28</span>
+      <a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:9px 18px;text-decoration:none;background:#f0ffe0;color:#020408;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+<div style="flex-shrink:0;width:310px;background:#060a1a;border:1px solid rgba(240,255,224,.06);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="height:270px;overflow:hidden;position:relative;">
+    <img src="{{ 'product-aura.jpg' | asset_url }}" alt="AURA" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='none'"/><div style="position:absolute;top:12px;left:12px;font-size:8px;letter-spacing:.2em;text-transform:uppercase;padding:5px 11px;border:1px solid #93c5fd50;color:#93c5fd;background:#93c5fd10;z-index:2;">Fan Favorite</div>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,#060a1a 100%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:#93c5fd;transform:scaleX(0);transform-origin:left;transition:transform .5s;"></div>
+  </div>
+  <div style="padding:20px 22px 26px;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:#f0ffe0;line-height:1;margin-bottom:2px;">AURA</h3>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:#93c5fd;margin-bottom:10px;">Glow Oil</p>
+    <p style="font-size:11px;color:rgba(240,255,224,.32);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">3 Tropfen. Der Raum dreht sich um. Unser meistverkauftes Produkt — der Tan-Effekt macht den Unterschied.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">€32</span>
+      <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:9px 18px;text-decoration:none;background:transparent;border:1px solid #93c5fd40;color:rgba(240,255,224,.5);">Kaufen →</a>
+    </div>
+  </div>
+</div>
+<div style="flex-shrink:0;width:310px;background:#060a1a;border:1px solid rgba(240,255,224,.06);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="height:270px;overflow:hidden;position:relative;">
+    <img src="{{ 'product-lunar.jpg' | asset_url }}" alt="LUNAR" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='none'"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,#060a1a 100%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:#5eead4;transform:scaleX(0);transform-origin:left;transition:transform .5s;"></div>
+  </div>
+  <div style="padding:20px 22px 26px;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:#f0ffe0;line-height:1;margin-bottom:2px;">LUNAR</h3>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:#5eead4;margin-bottom:10px;">Hydra Gel</p>
+    <p style="font-size:11px;color:rgba(240,255,224,.32);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Glass Skin ist kein Filter. Es ist LUNAR. Hyaluronsäure zieht tief ein — du wachst auf wie nach einem Spa.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">€26</span>
+      <a href="https://auraqlabs.myshopify.com/products/lunar-hydra-gel" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:9px 18px;text-decoration:none;background:transparent;border:1px solid #5eead440;color:rgba(240,255,224,.5);">Kaufen →</a>
+    </div>
+  </div>
+</div>
+<div style="flex-shrink:0;width:310px;background:#060a1a;border:1px solid rgba(240,255,224,.06);position:relative;overflow:hidden;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="height:270px;overflow:hidden;position:relative;">
+    <img src="{{ 'product-eclipse.jpg' | asset_url }}" alt="ECLIPSE" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .7s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='none'"/>
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,#060a1a 100%);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:#a78bfa;transform:scaleX(0);transform-origin:left;transition:transform .5s;"></div>
+  </div>
+  <div style="padding:20px 22px 26px;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:#f0ffe0;line-height:1;margin-bottom:2px;">ECLIPSE</h3>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:#a78bfa;margin-bottom:10px;">Daily Cream</p>
+    <p style="font-size:11px;color:rgba(240,255,224,.32);line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Macht was Peptide versprechen. Poren? Kaum sichtbar. Glow? Täglich. Das ist dein tägliches Upgrade.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">€29</span>
+      <a href="https://auraqlabs.myshopify.com/products/eclipse-daily-cream" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:9px 18px;text-decoration:none;background:transparent;border:1px solid #a78bfa40;color:rgba(240,255,224,.5);">Kaufen →</a>
+    </div>
+  </div>
+</div></div>
+</section>
+
+<!-- INGREDIENTS -->
+<section style="padding:100px 56px;background:#060a1a;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:48px;">
+    <p class="stag">Wirkstoffe</p>
+    <h2 class="stit">Was wirklich <em style="color:#5eead4;">wirkt.</em></h2>
+    <p style="font-size:13px;color:rgba(240,255,224,.4);max-width:480px;margin:12px auto 0;line-height:1.65;">Klinisch bewiesen. Nicht gehyped.</p>
+  </div>
+  <div class="ig">
+    <div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#fbbf24,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #fbbf2440;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#fbbf24;background:#fbbf2408;">🔥 TikTok Trend</div><div style="font-size:26px;color:#fbbf24;margin-bottom:10px;">◇</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">Vitamin C</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">L-Ascorbic Acid</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Hochdosiert für sofortigen Glow. Schützt vor freien Radikalen und hellt Hyperpigmentierung auf.</p></div><div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#93c5fd,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #93c5fd40;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#93c5fd;background:#93c5fd08;">💧 Glass Skin</div><div style="font-size:26px;color:#93c5fd;margin-bottom:10px;">◈</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">Hyaluronsäure</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">Low & High Molecular</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Bindet das 1000-fache seines Gewichts an Wasser. Sofortige Hydration von innen.</p></div><div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#5eead4,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #5eead440;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#5eead4;background:#5eead408;">⬡ Besser als Peptide</div><div style="font-size:26px;color:#5eead4;margin-bottom:10px;">◆</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">Niacinamide</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">Vitamin B3 — 5%</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Verfeinert Poren, reguliert Talgproduktion. Klinisch bewiesen — nicht gehyped.</p></div><div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#a78bfa,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #a78bfa40;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#a78bfa;background:#a78bfa08;">✦ Hidden Gem</div><div style="font-size:26px;color:#a78bfa;margin-bottom:10px;">✦</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">Sodium PCA</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">Natural Moisturizing Factor</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Kommt in deiner eigenen Haut vor. Bindet Wasser tiefer als Hyaluronsäure alleine.</p></div><div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#c084fc,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #c084fc40;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#c084fc;background:#c084fc08;">🔬 Skin Renewal</div><div style="font-size:26px;color:#c084fc;margin-bottom:10px;">◎</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">AHA Complex</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">Glycolic + Lactic Acid</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Sanfte Exfoliation die tote Hautzellen entfernt und den Teint vereinheitlicht.</p></div><div class="ic" onmouseover="this.querySelector('.il').style.opacity=1;this.style.transform='translateY(-6px)';this.style.borderColor='rgba(240,255,224,.12)'" onmouseout="this.querySelector('.il').style.opacity=0;this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'"><div class="il" style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#5eead4,transparent);opacity:0;transition:opacity .4s;"></div><div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #5eead440;padding:5px 10px;width:fit-content;margin-bottom:14px;color:#5eead4;background:#5eead408;">🌿 Skin Repair</div><div style="font-size:26px;color:#5eead4;margin-bottom:10px;">⬡</div><h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:2px;">Panthenol</h3><p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:10px;">Vitamin B5</p><p style="font-size:12px;color:rgba(240,255,224,.4);line-height:1.65;">Repariert die Hautbarriere. Sorgt dafür dass alle anderen Wirkstoffe besser wirken.</p></div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section style="padding:100px 56px;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:48px;"><p class="stag">Der Unterschied</p><h2 class="stit">Warum <em style="color:#93c5fd;">AURAQ LABS</em> gewinnt.</h2></div>
+  <div class="ct">
+    <div class="cr" style="background:#060a1a;"><div class="cc" style="border-left:none;font-size:9px;letter-spacing:.18em;text-transform:uppercase;"></div><div class="cc" style="font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#5eead4;">AURAQ LABS</div><div class="cc" style="font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(240,255,224,.25);">Andere</div></div>
+    <div class="cr"><div class="cc" style="border-left:none;">Besser wirksam als Peptide</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">Vegan & Clean Beauty</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">EU Produziert</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">Dermatologisch getestet</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">Sichtbar ab Tag 1</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">Glass-Skin System</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">Kein Mineral Öl / Parabene</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div><div class="cr"><div class="cc" style="border-left:none;">5-Produkt Komplett-System</div><div class="cc" style="color:#5eead4;font-size:18px;">✓</div><div class="cc" style="color:rgba(240,255,224,.12);font-size:16px;">✕</div></div>
+  </div>
+</section>
+
+<!-- BUNDLES -->
+<section id="bundles" style="padding:100px 56px;background:#060a1a;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:48px;"><p class="stag">Sets & Bundles</p><h2 class="stit">Mehr Glow.<br><em style="color:#c084fc;">Weniger zahlen.</em></h2></div>
+  <div class="bg" style="margin-bottom:60px;">
+    <div style="border:1px solid rgba(240,255,224,.06);padding:36px 28px;position:relative;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #93c5fd40;padding:5px 12px;width:fit-content;margin-bottom:18px;color:#93c5fd;background:#93c5fd0a;">Einstieg</div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;margin-bottom:3px;">Glow Starter</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:rgba(240,255,224,.4);margin-bottom:18px;">2 Produkte — der perfekte Anfang</p>
+  <div style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid rgba(240,255,224,.06);"><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#93c5fd;flex-shrink:0;"></div>DAWN — Ritual Foam</div><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#93c5fd;flex-shrink:0;"></div>AURA — Glow Oil</div></div>
+  <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:6px;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:24px;">€49</span>
+    <span style="font-size:14px;color:rgba(240,255,224,.2);text-decoration:line-through;">€56</span>
+  </div>
+  <p style="font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#5eead4;margin-bottom:18px;">✓ Du sparst €7 — 12% Rabatt</p>
+  <a href="https://auraqlabs.myshopify.com/collections/all" style="display:block;width:100%;text-align:center;padding:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:transparent;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.4);">Bundle kaufen →</a>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.12);padding:36px 28px;position:relative;background:linear-gradient(180deg,rgba(255,255,255,.03),transparent);transition:border-color .4s;" onmouseover="this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.borderColor='rgba(240,255,224,.12)'">
+  <div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #fbbf2440;padding:5px 12px;width:fit-content;margin-bottom:18px;color:#fbbf24;background:#fbbf240a;">Bestseller ★</div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;margin-bottom:3px;">Maxx Essential</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:rgba(240,255,224,.4);margin-bottom:18px;">3 Produkte — das Glow-Maxxing System</p>
+  <div style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid rgba(240,255,224,.06);"><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#fbbf24;flex-shrink:0;"></div>DAWN — Ritual Foam</div><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#fbbf24;flex-shrink:0;"></div>SOLAR — Radiance Serum</div><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#fbbf24;flex-shrink:0;"></div>AURA — Glow Oil</div></div>
+  <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:6px;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:24px;">€69</span>
+    <span style="font-size:14px;color:rgba(240,255,224,.2);text-decoration:line-through;">€84</span>
+  </div>
+  <p style="font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#5eead4;margin-bottom:18px;">✓ Du sparst €15 — 18% Rabatt</p>
+  <a href="https://auraqlabs.myshopify.com/collections/all" style="display:block;width:100%;text-align:center;padding:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:#f0ffe0;color:#020408;">Bundle kaufen →</a>
+</div>
+    <div style="border:1px solid rgba(240,255,224,.06);padding:36px 28px;position:relative;background:#060a1a;transition:border-color .4s;" onmouseover="this.style.borderColor='rgba(240,255,224,.14)'" onmouseout="this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #c084fc40;padding:5px 12px;width:fit-content;margin-bottom:18px;color:#c084fc;background:#c084fc0a;">Komplettpaket</div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;margin-bottom:3px;">Chrome Skin System</h3>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:rgba(240,255,224,.4);margin-bottom:18px;">Alle 5 Produkte — maximaler Glow</p>
+  <div style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid rgba(240,255,224,.06);"><div style="display:flex;align-items:center;gap:9px;font-size:12px;color:rgba(240,255,224,.4);margin-bottom:5px;"><div style="width:6px;height:6px;border-radius:50%;background:#c084fc;flex-shrink:0;"></div>DAWN · SOLAR · AURA · LUNAR · ECLIPSE</div></div>
+  <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:6px;">
+    <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:24px;">€119</span>
+    <span style="font-size:14px;color:rgba(240,255,224,.2);text-decoration:line-through;">€139</span>
+  </div>
+  <p style="font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#5eead4;margin-bottom:18px;">✓ Du sparst €20 — 14% Rabatt</p>
+  <a href="https://auraqlabs.myshopify.com/collections/all" style="display:block;width:100%;text-align:center;padding:14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;background:transparent;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.4);">Bundle kaufen →</a>
+</div>
+  </div>
+  <!-- Interactive All-5 Group Shot -->
+  <div style="max-width:1080px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:22px;"><p style="font-size:9px;letter-spacing:.35em;text-transform:uppercase;color:rgba(240,255,224,.35);margin-bottom:6px;">✦ Klick auf ein Produkt</p><h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(22px,2.5vw,36px);">Chrome Skin System — Alle 5 Produkte</h3></div>
+    <div style="position:relative;border:1px solid rgba(240,255,224,.07);overflow:hidden;aspect-ratio:16/7;" onclick="clearHS()">
+      <img src="{{ 'group-shot-all5.jpg' | asset_url }}" alt="Chrome Skin System" style="width:100%;height:100%;object-fit:cover;" loading="lazy"/>
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 80% at 50% 50%,transparent 40%,rgba(2,4,8,.4) 100%);pointer-events:none;"></div>
+      <div style="position:absolute;left:12%;top:55%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('b1')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#c084fc;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #c084fc90;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #c084fc;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-b1" style="position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:190px;background:rgba(4,6,18,.97);border:1px solid #c084fc35;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#c084fc,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#c084fc;margin-bottom:4px;">Ritual Foam</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">DAWN</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Cleanse like a ritual.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€24</span>
+      <a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#c084fc;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:30%;top:42%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('b2')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#fbbf24;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #fbbf2490;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #fbbf24;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-b2" style="position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:190px;background:rgba(4,6,18,.97);border:1px solid #fbbf2435;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#fbbf24,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#fbbf24;margin-bottom:4px;">Radiance Serum</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">SOLAR</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Vitamin C. Ab Tag 1.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€28</span>
+      <a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#fbbf24;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:52%;top:62%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('b3')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#93c5fd;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #93c5fd90;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #93c5fd;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-b3" style="position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);width:190px;background:rgba(4,6,18,.97);border:1px solid #93c5fd35;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#93c5fd,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#93c5fd;margin-bottom:4px;">Glow Oil</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">AURA</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">3 Tropfen. Der Raum.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€32</span>
+      <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#93c5fd;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:70%;top:46%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('b4')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#a78bfa;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #a78bfa90;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #a78bfa;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-b4" style="position:absolute;bottom:calc(100% + 14px);right:-8px;width:190px;background:rgba(4,6,18,.97);border:1px solid #a78bfa35;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#a78bfa,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#a78bfa;margin-bottom:4px;">Daily Cream</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">ECLIPSE</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Macht was Peptide versprechen.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€29</span>
+      <a href="https://auraqlabs.myshopify.com/products/eclipse-daily-cream" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#a78bfa;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;left:86%;top:56%;transform:translate(-50%,-50%);z-index:10;cursor:pointer;" onclick="event.stopPropagation();hs('b5')">
+  <div style="width:14px;height:14px;border-radius:50%;background:#5eead4;border:2.5px solid rgba(255,255,255,.9);box-shadow:0 0 20px #5eead490;position:relative;z-index:2;">
+    <div style="position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #5eead4;animation:pulse 2.5s infinite;"></div>
+  </div>
+  <div id="h-b5" style="position:absolute;bottom:calc(100% + 14px);right:-8px;width:190px;background:rgba(4,6,18,.97);border:1px solid #5eead435;backdrop-filter:blur(24px);padding:16px;display:none;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.6);">
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#5eead4,transparent);"></div>
+    <p style="font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:#5eead4;margin-bottom:4px;">Hydra Gel</p>
+    <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:4px;">LUNAR</h4>
+    <p style="font-size:11px;color:rgba(240,255,224,.4);margin-bottom:12px;">Glass Skin ist kein Filter.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;">€26</span>
+      <a href="https://auraqlabs.myshopify.com/products/lunar-hydra-gel" style="font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;text-decoration:none;background:#5eead4;color:#020408;font-weight:600;">Kaufen →</a>
+    </div>
+  </div>
+</div>
+      <div style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:rgba(240,255,224,.25);white-space:nowrap;pointer-events:none;">✦ Auf Produkt tippen</div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE/AFTER -->
+<section id="ergebnisse" style="padding:100px 56px;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:40px;"><p class="stag">Echte Ergebnisse</p><h2 class="stit">Sichtbar. <em style="color:#5eead4;">Ab Tag 1.</em></h2><p style="font-size:12px;color:rgba(240,255,224,.35);margin-top:10px;">Zieh den Slider um den Unterschied zu sehen.</p></div>
+  <div class="ba" id="baw" onmousedown="bdrag=true" onmouseup="bdrag=false" onmouseleave="bdrag=false" onmousemove="if(bdrag)baset(event.clientX)" onclick="baset(event.clientX)" ontouchstart="bdrag=true" ontouchend="bdrag=false" ontouchmove="event.preventDefault();baset(event.touches[0].clientX)">
+    <img src="{{ 'before-skin.jpg' | asset_url }}" alt="Vorher" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"/>
+    <div id="ba-a" style="position:absolute;inset:0;clip-path:inset(0 50% 0 0);"><img src="{{ 'after-skin.jpg' | asset_url }}" alt="Nachher" style="width:100%;height:100%;object-fit:cover;"/></div>
+    <div id="ba-d" style="position:absolute;top:0;bottom:0;left:50%;width:2px;background:rgba(240,255,224,.85);transform:translateX(-50%);z-index:10;pointer-events:none;">
+      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#f0ffe0;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(147,197,253,.5);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 5l-4 7 4 7M16 5l4 7-4 7" stroke="#020408" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+    </div>
+    <div style="position:absolute;bottom:12px;left:12px;font-size:8px;letter-spacing:.28em;text-transform:uppercase;background:rgba(2,4,8,.8);padding:5px 11px;color:rgba(240,255,224,.5);z-index:5;">Vorher</div>
+    <div style="position:absolute;bottom:12px;right:12px;font-size:8px;letter-spacing:.28em;text-transform:uppercase;background:rgba(2,4,8,.8);padding:5px 11px;color:#5eead4;z-index:5;">Nachher ✦</div>
+  </div>
+  <div style="display:flex;justify-content:center;gap:72px;margin-top:32px;">
+    <div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;color:#5eead4;margin-bottom:5px;">98%</div><div style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Sichtbare Verbesserung</div></div><div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;color:#5eead4;margin-bottom:5px;">Tag 1</div><div style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Erste Ergebnisse</div></div><div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;color:#fbbf24;margin-bottom:5px;">4.9 ★</div><div style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Kundenbewertung</div></div>
+  </div>
+</section>
+
+<!-- CALLOUT -->
+<section style="position:relative;min-height:55vh;display:flex;align-items:center;justify-content:center;text-align:center;border-top:1px solid rgba(240,255,224,.06);overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(10,20,50,.8),#020408 70%);"></div>
+  <div style="position:relative;z-index:2;padding:80px 40px;">
+    <p style="font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:#5eead4;margin-bottom:18px;">Das Versprechen</p>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(42px,7vw,92px);line-height:.95;margin-bottom:22px;">Der Raum<br>wird es <em style="font-style:italic;background:linear-gradient(135deg,#93c5fd,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">merken.</em></h2>
+    <p style="font-size:14px;color:rgba(240,255,224,.4);max-width:460px;margin:0 auto 32px;line-height:1.65;">Jeder Moment mit AURAQ LABS verwandelt deine tägliche Pflege in etwas tiefgreifend Persönliches.</p>
+    <a href="https://auraqlabs.myshopify.com/collections/all" class="btn">Jetzt shoppen →</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" style="padding:100px 56px;background:#060a1a;border-top:1px solid rgba(240,255,224,.06);">
+  <div style="text-align:center;margin-bottom:56px;"><p class="stag">Community</p><h2 class="stit">Was sie sagen.</h2></div>
+  <div class="rg">
+    <div style="background:#020408;border:1px solid rgba(240,255,224,.06);padding:36px 28px;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(240,255,224,.1)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#93c5fd,#a78bfa);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;">L</div>
+  <div style="text-align:center;color:#fbbf24;letter-spacing:3px;margin-bottom:12px;font-size:14px;">★★★★★</div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;line-height:1.6;text-align:center;color:rgba(240,255,224,.8);margin-bottom:16px;">"AURA Glow Oil hat mein Game komplett verändert. Leute fragen mich ständig ob ich gerade im Urlaub war."</p>
+  <p style="text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Lucas K.</p>
+  <p style="text-align:center;font-size:9px;color:rgba(240,255,224,.2);margin-top:3px;">AURA — Glow Oil</p>
+</div>
+    <div style="background:#020408;border:1px solid rgba(240,255,224,.06);padding:36px 28px;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(240,255,224,.1)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#5eead4,#93c5fd);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;">M</div>
+  <div style="text-align:center;color:#fbbf24;letter-spacing:3px;margin-bottom:12px;font-size:14px;">★★★★★</div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;line-height:1.6;text-align:center;color:rgba(240,255,224,.8);margin-bottom:16px;">"LUNAR Hydra Gel ist unglaublich. Man spürt es kaum — aber die Haut sieht nach einer Woche komplett anders aus."</p>
+  <p style="text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Max B.</p>
+  <p style="text-align:center;font-size:9px;color:rgba(240,255,224,.2);margin-top:3px;">LUNAR — Hydra Gel</p>
+</div>
+    <div style="background:#020408;border:1px solid rgba(240,255,224,.06);padding:36px 28px;transition:transform .4s,border-color .4s;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(240,255,224,.1)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(240,255,224,.06)'">
+  <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#a78bfa,#c084fc);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;">F</div>
+  <div style="text-align:center;color:#fbbf24;letter-spacing:3px;margin-bottom:12px;font-size:14px;">★★★★★</div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;line-height:1.6;text-align:center;color:rgba(240,255,224,.8);margin-bottom:16px;">"Endlich eine Skincare Brand die wirklich premium wirkt. Das Packaging ist krass, die Wirkung noch krasser."</p>
+  <p style="text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.35);">Finn R.</p>
+  <p style="text-align:center;font-size:9px;color:rgba(240,255,224,.2);margin-top:3px;">Full Set</p>
+</div>
+  </div>
+  <!-- Newsletter -->
+  <div style="text-align:center;padding-top:56px;border-top:1px solid rgba(240,255,224,.06);max-width:500px;margin:0 auto;">
+    <h3 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(22px,3vw,36px);margin-bottom:7px;">Bleib im Loop.</h3>
+    <p style="font-size:12px;color:rgba(240,255,224,.4);margin-bottom:22px;">Exklusive Drops, Skincare Tipps und Angebote direkt ins Postfach.</p>
+    <div style="display:flex;border:1px solid rgba(240,255,224,.1);overflow:hidden;">
+      <input type="email" placeholder="deine@email.com" style="flex:1;background:transparent;border:none;outline:none;padding:13px 16px;color:#f0ffe0;font-family:'DM Sans',sans-serif;font-size:13px;"/>
+      <button style="background:#f0ffe0;color:#020408;border:none;padding:13px 22px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fg">
+    <div>
+      <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:14px;letter-spacing:.26em;margin-bottom:10px;">AURAQ LABS</div>
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:rgba(240,255,224,.4);margin-bottom:22px;">Skin that speaks first.</p>
+      <div style="display:flex;gap:16px;">
+        <a href="https://instagram.com/auraqlabs" style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.25);text-decoration:none;transition:color .3s;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.25)'">Instagram</a>
+        <a href="https://tiktok.com/@auraqlabs" style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,255,224,.25);text-decoration:none;transition:color .3s;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.25)'">TikTok</a>
+      </div>
+    </div>
+    <div class="fc"><h4>Produkte</h4><a href="https://auraqlabs.myshopify.com/products/dawn-ritual-foam">DAWN — Ritual Foam</a><a href="https://auraqlabs.myshopify.com/products/solar-radiance-serum">SOLAR — Radiance Serum</a><a href="https://auraqlabs.myshopify.com/products/aura-glow-oil">AURA — Glow Oil</a><a href="https://auraqlabs.myshopify.com/products/lunar-hydra-gel">LUNAR — Hydra Gel</a><a href="https://auraqlabs.myshopify.com/products/eclipse-daily-cream">ECLIPSE — Daily Cream</a></div>
+    <div class="fc"><h4>Brand</h4><a href="#">Über uns</a><a href="#">FAQ</a><a href="#">Nachhaltigkeit</a></div>
+    <div class="fc"><h4>Support</h4><a href="https://auraqlabs.myshopify.com/policies/shipping-policy">Versand & Rückgabe</a><a href="https://auraqlabs.myshopify.com/policies/privacy-policy">Datenschutz</a><a href="https://auraqlabs.myshopify.com/policies/terms-of-service">AGB</a><a href="#">Impressum</a></div>
+  </div>
+  <div style="display:flex;justify-content:space-between;padding-top:24px;border-top:1px solid rgba(240,255,224,.06);">
+    <p style="font-size:10px;color:rgba(240,255,224,.2);">© 2026 AURAQ LABS. Alle Rechte vorbehalten.</p>
+    <p style="font-size:10px;color:rgba(240,255,224,.2);">Made in Germany 🖤</p>
+  </div>
+</footer>
+
+<!-- STICKY BAR -->
+<div class="sb" id="sb">
+  <div style="display:flex;align-items:center;gap:20px;">
+    <div><div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#93c5fd;">AURA</div><div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12px;color:rgba(240,255,224,.4);">Glow Oil — Bestseller ★</div></div>
+    <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:17px;color:#93c5fd;">€32</div>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px;">
+    <a href="https://auraqlabs.myshopify.com/products/aura-glow-oil" class="btn" style="font-size:9px;padding:11px 22px;">Jetzt kaufen →</a>
+    <button onclick="document.getElementById('sb').remove()" style="background:none;border:none;color:rgba(240,255,224,.4);font-size:18px;cursor:pointer;">✕</button>
+  </div>
+</div>
+
+<script>
+
+// Nav + progress
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('sc',scrollY>80);
+  document.getElementById('prog').style.transform=`scaleX(${scrollY/(document.body.scrollHeight-innerHeight)})`;
+  document.getElementById('sb')?.classList.toggle('v',scrollY>innerHeight*.8);
+});
+// Hotspots
+function hs(id){const c=document.getElementById('h-'+id);if(!c)return;const shown=c.style.display==='block';clearHS();if(!shown)c.style.display='block'}
+function clearHS(){document.querySelectorAll('[id^="h-"]').forEach(e=>e.style.display='none')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')clearHS()});
+// Routine tabs
+function stab(t){['m','e','n'].forEach(x=>{
+  document.getElementById('rt-'+x).style.display=x===t?'grid':'none';
+  const b=document.getElementById('tb-'+x);
+  b.style.color=x===t?'#f0ffe0':'rgba(240,255,224,.35)';
+  b.style.borderBottom=x===t?'1px solid #f0ffe0':'none';
+  b.style.bottom=x===t?'-1px':'0';
+})}
+// Before/After
+let bdrag=false;
+function baset(cx){
+  const r=document.getElementById('baw').getBoundingClientRect();
+  const p=Math.max(0,Math.min(1,(cx-r.left)/r.width));
+  document.getElementById('ba-a').style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;
+  document.getElementById('ba-d').style.left=(p*100)+'%';
+}
+// Counters
+function cnt(id,target,suf){let v=0;const s=target/80;const t=setInterval(()=>{v=Math.min(v+s,target);document.getElementById(id).textContent=Math.floor(v).toLocaleString()+suf;if(v>=target)clearInterval(t)},20)}
+new IntersectionObserver(en=>en.forEach(e=>{if(e.isIntersecting){if(e.target.id==='c1')cnt('c1',2400,'+');if(e.target.id==='c2')cnt('c2',96,'%');this.unobserve(e.target)}},{threshold:.5})).observe(document.getElementById('c1')||document.body);
+new IntersectionObserver(en=>en.forEach(e=>{if(e.isIntersecting){cnt('c2',96,'%');this.unobserve(e.target)}},{threshold:.5})).observe(document.getElementById('c2')||document.body);
+
+</script>
+
+{% schema %}
+{"name":"AURAQ Home","settings":[]}
+{% endschema %}

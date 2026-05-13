@@ -1,0 +1,81 @@
+<style>
+*,*::before,*::after{box-sizing:border-box;}
+html,body{margin:0!important;padding:0!important;background:#030512!important;color:#f0ffe0!important;}
+.shopify-section:not(#shopify-section-cart){display:none!important;}
+header,footer,.site-header,.site-footer,.announcement-bar{display:none!important;}
+</style>
+
+<div style="min-height:100vh;background:#030512;font-family:'DM Sans',sans-serif;padding:100px 56px 80px;max-width:1200px;margin:0 auto;">
+
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:52px;">
+    <div>
+      <p style="font-size:9px;letter-spacing:.38em;text-transform:uppercase;color:rgba(240,255,224,.4);margin-bottom:8px;">Dein</p>
+      <h1 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,6vw,72px);">Warenkorb.</h1>
+    </div>
+    <a href="https://auraqlabs.myshopify.com/collections/all" style="font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:rgba(240,255,224,.4);text-decoration:none;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.4)'">Weiter shoppen</a>
+  </div>
+
+  {% if cart.item_count > 0 %}
+  <div style="display:grid;grid-template-columns:1fr 380px;gap:52px;align-items:start;">
+
+    <!-- Items -->
+    <div>
+      {% for item in cart.items %}
+      <div style="display:flex;gap:20px;padding:24px 0;border-bottom:1px solid rgba(240,255,224,.06);align-items:center;">
+        <div style="width:88px;height:88px;background:#060a1a;flex-shrink:0;border:1px solid rgba(240,255,224,.06);overflow:hidden;">
+          {% if item.image %}<img src="{{ item.image | img_url: '200x' }}" alt="{{ item.image.alt }}" style="width:100%;height:100%;object-fit:cover;"/>{% endif %}
+        </div>
+        <div style="flex:1;">
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;margin-bottom:3px;">{{ item.product.title }}</h3>
+          <p style="font-size:11px;color:rgba(240,255,224,.35);margin-bottom:12px;">{{ item.variant.title }}</p>
+          <div style="display:flex;align-items:center;gap:0;">
+            <a href="/cart/change?line={{ forloop.index }}&quantity={{ item.quantity | minus: 1 }}" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.5);text-decoration:none;font-size:16px;transition:all .3s;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.5)'">−</a>
+            <span style="width:40px;text-align:center;font-family:'Syne',sans-serif;font-weight:700;font-size:14px;">{{ item.quantity }}</span>
+            <a href="/cart/change?line={{ forloop.index }}&quantity={{ item.quantity | plus: 1 }}" style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.5);text-decoration:none;font-size:16px;transition:all .3s;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.5)'">+</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:17px;text-align:right;margin-bottom:8px;">{{ item.line_price | money }}</div>
+          <a href="/cart/change?line={{ forloop.index }}&quantity=0" style="font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:rgba(240,255,224,.25);text-decoration:none;display:block;text-align:right;transition:color .3s;" onmouseover="this.style.color='rgba(240,255,224,.6)'" onmouseout="this.style.color='rgba(240,255,224,.25)'">Entfernen</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Summary -->
+    <div style="background:#060a1a;border:1px solid rgba(240,255,224,.06);padding:32px;position:sticky;top:100px;">
+      <h2 style="font-family:'Cormorant Garamond',serif;font-size:24px;margin-bottom:24px;">Bestellübersicht</h2>
+      <div style="display:flex;justify-content:space-between;font-size:13px;color:rgba(240,255,224,.4);margin-bottom:10px;">
+        <span>Zwischensumme</span><span>{{ cart.total_price | money }}</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(240,255,224,.3);margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid rgba(240,255,224,.06);">
+        <span>Versand</span><span>Wird berechnet</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-family:'Syne',sans-serif;font-weight:700;font-size:20px;margin-bottom:24px;">
+        <span>Gesamt</span><span>{{ cart.total_price | money }}</span>
+      </div>
+      <a href="/checkout" style="display:block;width:100%;text-align:center;background:#f0ffe0;color:#020408;padding:17px;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px;transition:opacity .3s;" onmouseover="this.style.opacity=.85" onmouseout="this.style.opacity=1">Zur Kasse →</a>
+      <a href="https://auraqlabs.myshopify.com/collections/all" style="display:block;width:100%;text-align:center;background:transparent;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.4);padding:15px;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;transition:all .3s;" onmouseover="this.style.color='#f0ffe0';this.style.borderColor='rgba(240,255,224,.3)'" onmouseout="this.style.color='rgba(240,255,224,.4)';this.style.borderColor='rgba(240,255,224,.1)'">Weiter einkaufen</a>
+      <div style="font-size:11px;color:rgba(240,255,224,.25);line-height:2.2;">
+        <div>✦ Sichere & verschlüsselte Zahlung</div>
+        <div>✦ Versand in 24h</div>
+        <div>✦ 30 Tage Rückgabe</div>
+      </div>
+    </div>
+  </div>
+
+  {% else %}
+  <div style="text-align:center;padding:100px 0;">
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:rgba(240,255,224,.35);margin-bottom:32px;">Dein Warenkorb ist leer.</p>
+    <a href="https://auraqlabs.myshopify.com/collections/all" style="background:#f0ffe0;color:#020408;padding:15px 36px;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;transition:opacity .3s;" onmouseover="this.style.opacity=.85" onmouseout="this.style.opacity=1">Kollektion entdecken →</a>
+  </div>
+  {% endif %}
+</div>
+
+<style>
+@media(max-width:900px){
+  div[style*="grid-template-columns:1fr 380px"]{grid-template-columns:1fr!important;}
+  div[style*="position:sticky;top:100px"]{position:static!important;}
+  div[style*="padding:100px 56px"]{padding:80px 22px 56px!important;}
+}
+</style>

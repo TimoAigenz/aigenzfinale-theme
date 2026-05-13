@@ -1,0 +1,100 @@
+<style>
+*,*::before,*::after{box-sizing:border-box;}
+html,body{margin:0!important;padding:0!important;background:#030512!important;color:#f0ffe0!important;}
+.shopify-section:not(#shopify-section-product){display:none!important;}
+header,footer,.site-header,.site-footer,.announcement-bar{display:none!important;}
+</style>
+
+<div style="min-height:100vh;background:#030512;font-family:'DM Sans',sans-serif;padding:100px 56px 80px;max-width:1200px;margin:0 auto;">
+
+  <a href="javascript:history.back()" style="font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(240,255,224,.4);text-decoration:none;display:inline-flex;align-items:center;gap:8px;margin-bottom:52px;transition:color .3s;" onmouseover="this.style.color='#f0ffe0'" onmouseout="this.style.color='rgba(240,255,224,.4)'">← Zurück</a>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;">
+
+    <!-- Images -->
+    <div>
+      {% if product.images.size > 0 %}
+        <div style="position:relative;aspect-ratio:1;overflow:hidden;border:1px solid rgba(240,255,224,.06);background:#060a1a;">
+          <img id="main-img" src="{{ product.featured_image | img_url: '800x800', crop: 'center' }}" alt="{{ product.title }}" style="width:100%;height:100%;object-fit:cover;"/>
+        </div>
+        {% if product.images.size > 1 %}
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:4px;">
+          {% for image in product.images limit: 4 %}
+          <div style="aspect-ratio:1;overflow:hidden;border:1px solid rgba(240,255,224,.06);cursor:pointer;background:#060a1a;" onclick="document.getElementById('main-img').src='{{ image | img_url: '800x800' }}'">
+            <img src="{{ image | img_url: '200x200', crop: 'center' }}" alt="{{ image.alt }}" style="width:100%;height:100%;object-fit:cover;opacity:.6;transition:opacity .3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.6"/>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+      {% else %}
+      <div style="aspect-ratio:1;background:#060a1a;border:1px solid rgba(240,255,224,.06);display:flex;align-items:center;justify-content:center;">
+        <span style="font-family:'Cormorant Garamond',serif;font-size:100px;color:rgba(240,255,224,.06);">{{ product.title | slice: 0, 1 }}</span>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Product Info -->
+    <div style="position:sticky;top:100px;">
+      <p style="font-size:9px;letter-spacing:.38em;text-transform:uppercase;color:rgba(240,255,224,.35);margin-bottom:14px;">Chrome Skin Collection — AURAQ LABS</p>
+      <h1 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(52px,6vw,80px);line-height:.92;margin-bottom:8px;">{{ product.title }}</h1>
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:rgba(240,255,224,.4);margin-bottom:28px;">{{ product.type }}</p>
+
+      <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:30px;margin-bottom:28px;color:#93c5fd;">
+        {{ product.price | money }}
+        {% if product.compare_at_price > product.price %}
+          <span style="font-size:16px;color:rgba(240,255,224,.25);text-decoration:line-through;margin-left:10px;">{{ product.compare_at_price | money }}</span>
+        {% endif %}
+      </div>
+
+      {% form 'product', product %}
+        {% unless product.has_only_default_variant %}
+          <select name="id" style="width:100%;background:#060a1a;border:1px solid rgba(240,255,224,.1);color:#f0ffe0;padding:14px 16px;font-family:'DM Sans',sans-serif;font-size:13px;margin-bottom:16px;outline:none;cursor:pointer;appearance:none;">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}" {% if variant == product.selected_or_first_available_variant %}selected{% endif %}>
+                {{ variant.title }} — {{ variant.price | money }}
+              </option>
+            {% endfor %}
+          </select>
+        {% else %}
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        {% endunless %}
+
+        <button type="submit" name="add"
+          style="width:100%;background:#f0ffe0;color:#020408;border:none;padding:18px;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;margin-bottom:12px;transition:opacity .3s;"
+          onmouseover="this.style.opacity=.85" onmouseout="this.style.opacity=1"
+          {% unless product.available %}disabled{% endunless %}>
+          {% if product.available %}In den Warenkorb →{% else %}Ausverkauft{% endif %}
+        </button>
+        <a href="https://auraqlabs.myshopify.com/collections/all" style="display:block;width:100%;text-align:center;padding:16px;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;background:transparent;border:1px solid rgba(240,255,224,.1);color:rgba(240,255,224,.4);transition:all .3s;margin-bottom:28px;" onmouseover="this.style.color='#f0ffe0';this.style.borderColor='rgba(240,255,224,.3)'" onmouseout="this.style.color='rgba(240,255,224,.4)';this.style.borderColor='rgba(240,255,224,.1)'">Weiter shoppen</a>
+      {% endform %}
+
+      <!-- Description -->
+      {% if product.description != blank %}
+      <div style="font-size:13px;line-height:1.75;color:rgba(240,255,224,.4);margin-bottom:28px;padding-top:24px;border-top:1px solid rgba(240,255,224,.06);">
+        {{ product.description }}
+      </div>
+      {% endif %}
+
+      <!-- Trust badges -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(240,255,224,.06);">
+        {% for item in "✦ Vegan & Clean,✦ Dermatologisch getestet,✦ Versand in 24h,✦ EU Produziert" | split: "," %}
+        <div style="font-size:11px;color:rgba(240,255,224,.3);padding:12px 0;border-bottom:1px solid rgba(240,255,224,.04);">{{ item }}</div>
+        {% endfor %}
+      </div>
+
+      <!-- Upsell -->
+      <div style="margin-top:24px;padding:18px 20px;background:#060a1a;border:1px solid rgba(240,255,224,.06);">
+        <p style="font-size:10px;color:rgba(240,255,224,.3);margin-bottom:6px;letter-spacing:.1em;">WIRD OFT ZUSAMMEN GEKAUFT:</p>
+        <a href="https://auraqlabs.myshopify.com/collections/all" style="font-size:13px;color:#93c5fd;text-decoration:none;">Maxx Essential Bundle ansehen — spare 18% →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+@media(max-width:900px){
+  div[style*="grid-template-columns:1fr 1fr;gap:72px"]{grid-template-columns:1fr!important;gap:32px!important;}
+  div[style*="padding:100px 56px"]{padding:80px 22px 56px!important;}
+  div[style*="position:sticky"]{position:static!important;}
+}
+</style>

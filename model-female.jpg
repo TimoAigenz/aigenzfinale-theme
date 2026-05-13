@@ -1,0 +1,31 @@
+
+// Nav + progress
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('sc',scrollY>80);
+  document.getElementById('prog').style.transform=`scaleX(${scrollY/(document.body.scrollHeight-innerHeight)})`;
+  document.getElementById('sb')?.classList.toggle('v',scrollY>innerHeight*.8);
+});
+// Hotspots
+function hs(id){const c=document.getElementById('h-'+id);if(!c)return;const shown=c.style.display==='block';clearHS();if(!shown)c.style.display='block'}
+function clearHS(){document.querySelectorAll('[id^="h-"]').forEach(e=>e.style.display='none')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')clearHS()});
+// Routine tabs
+function stab(t){['m','e','n'].forEach(x=>{
+  document.getElementById('rt-'+x).style.display=x===t?'grid':'none';
+  const b=document.getElementById('tb-'+x);
+  b.style.color=x===t?'#f0ffe0':'rgba(240,255,224,.35)';
+  b.style.borderBottom=x===t?'1px solid #f0ffe0':'none';
+  b.style.bottom=x===t?'-1px':'0';
+})}
+// Before/After
+let bdrag=false;
+function baset(cx){
+  const r=document.getElementById('baw').getBoundingClientRect();
+  const p=Math.max(0,Math.min(1,(cx-r.left)/r.width));
+  document.getElementById('ba-a').style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;
+  document.getElementById('ba-d').style.left=(p*100)+'%';
+}
+// Counters
+function cnt(id,target,suf){let v=0;const s=target/80;const t=setInterval(()=>{v=Math.min(v+s,target);document.getElementById(id).textContent=Math.floor(v).toLocaleString()+suf;if(v>=target)clearInterval(t)},20)}
+new IntersectionObserver(en=>en.forEach(e=>{if(e.isIntersecting){if(e.target.id==='c1')cnt('c1',2400,'+');if(e.target.id==='c2')cnt('c2',96,'%');this.unobserve(e.target)}},{threshold:.5})).observe(document.getElementById('c1')||document.body);
+new IntersectionObserver(en=>en.forEach(e=>{if(e.isIntersecting){cnt('c2',96,'%');this.unobserve(e.target)}},{threshold:.5})).observe(document.getElementById('c2')||document.body);
